@@ -1,7 +1,7 @@
 [⏪ BACK](/ourtacobot)<a name="top"></a>
 
 # OURTACOBOT TWITCH COMMANDS
-### GENERATED: 2026-12-13 03:48:20
+### GENERATED: 2026-12-14 03:05:53
 
 
 ### COMMAND PREFIXES
