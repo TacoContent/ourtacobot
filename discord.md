@@ -1,7 +1,7 @@
 [⏪ BACK](/ourtacobot)<a name="top"></a>
 
 # OURTACOBOT DISCORD COMMANDS
-### GENERATED: 2026-12-31 19:26:57
+### GENERATED: 2027-01-01 19:23:08
 
 
 ### COMMAND PREFIXES
